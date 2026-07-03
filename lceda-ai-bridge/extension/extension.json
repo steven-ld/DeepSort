@@ -1,0 +1,86 @@
+{
+	"name": "lceda-ai-gateway",
+	"uuid": "00dc55b3447d4714b85b2f888b80724a",
+	"displayName": "LCEDA AI Gateway",
+	"description": "Bridge local AI tools to the LCEDA/EasyEDA Pro extension API runtime.",
+	"version": "0.1.0",
+	"publisher": "local",
+	"engines": {
+		"eda": "^3.0.0"
+	},
+	"license": "Apache-2.0",
+	"repository": {
+		"type": "extension-store",
+		"url": ""
+	},
+	"categories": "Other",
+	"keywords": [
+		"AI",
+		"Automation",
+		"Bridge"
+	],
+	"images": {
+		"logo": "./images/logo.png"
+	},
+	"homepage": "",
+	"bugs": "",
+	"activationEvents": {},
+	"entry": "./dist/index",
+	"dependentExtensions": {},
+	"headerMenus": {
+		"home": [
+			{
+				"id": "aiGateway",
+				"title": "AI Gateway",
+				"menuItems": [
+					{
+						"id": "startBridge",
+						"title": "Start Bridge",
+						"registerFn": "startBridge"
+					},
+					{
+						"id": "stopBridge",
+						"title": "Stop Bridge",
+						"registerFn": "stopBridge"
+					}
+				]
+			}
+		],
+		"sch": [
+			{
+				"id": "aiGateway",
+				"title": "AI Gateway",
+				"menuItems": [
+					{
+						"id": "startBridge",
+						"title": "Start Bridge",
+						"registerFn": "startBridge"
+					},
+					{
+						"id": "stopBridge",
+						"title": "Stop Bridge",
+						"registerFn": "stopBridge"
+					}
+				]
+			}
+		],
+		"pcb": [
+			{
+				"id": "aiGateway",
+				"title": "AI Gateway",
+				"menuItems": [
+					{
+						"id": "startBridge",
+						"title": "Start Bridge",
+						"registerFn": "startBridge"
+					},
+					{
+						"id": "stopBridge",
+						"title": "Stop Bridge",
+						"registerFn": "stopBridge"
+					}
+				]
+			}
+		]
+	}
+}

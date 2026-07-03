@@ -1,0 +1,20 @@
+{
+  "name": "lceda-ai-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local bridge for AI agents to call LCEDA/EasyEDA Pro extension SDK code.",
+  "bin": {
+    "lceda-bridge": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/server.js",
+    "send": "node src/cli.js send",
+    "health": "node src/cli.js health",
+    "extension:build": "npm --prefix extension run build"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
